@@ -1,0 +1,30 @@
+# 环境与密钥
+.env
+*.env
+
+# 数据库文件
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# macOS
+.DS_Store
+
+# 日志
+*.log
+/tmp/
